@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 
   <!-- Homepage -->
   <url>
@@ -56,9 +56,18 @@
   </url>
   <url>
     <loc>https://www.seabreezehomeservice.com/permanent-lighting-san-diego.html</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.seabreezehomeservice.com/images/permanent-lighting-commercial-poster.jpg</video:thumbnail_loc>
+      <video:title>Permanent Lighting in San Diego with SeaBreeze Home Service</video:title>
+      <video:description>SeaBreeze Home Service owner Austin Greenwell explains why San Diego homeowners are switching to permanent Govee roofline lighting.</video:description>
+      <video:content_loc>https://www.seabreezehomeservice.com/images/permanent-lighting-commercial-san-diego.mp4</video:content_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-12-29T19:00:00-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://www.seabreezehomeservice.com/commercial-cleaning-san-diego.html</loc>
